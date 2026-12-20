@@ -57,6 +57,37 @@ python main.py
 
 Select an option from the interactive menu to manage student records or analyze academic performance.
 
+
+## Example Output
+
+### Student Registration
+
+```text
+Cual es el nombre del alumno: Alex
+Escribe tu calificación en orden (Física, Cálculo, Programación, Química).
+Escribe tu calificacion: 90
+Escribe tu calificacion: 85
+Escribe tu calificacion: 100
+Escribe tu calificacion: 95
+```
+
+### Individual Grade Report
+
+```text
+Física: 90.0
+Cálculo: 85.0
+Programación: 100.0
+Química: 95.0
+Promedio: 92.5 (aprobado)
+```
+
+### Average Grade by Subject
+
+```text
+Física: 90.0, Cálculo: 85.0, Programación: 100.0, Química: 95.0
+```
+
+
 ## Current Limitations
 
 - Student records are stored in memory.
