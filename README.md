@@ -106,4 +106,4 @@ Física: 90.0, Cálculo: 85.0, Programación: 100.0, Química: 95.0
 
 Luis Enrique Ruiz Olivarría
 
-Computer Science Student
+Computer Science and Technology Student
